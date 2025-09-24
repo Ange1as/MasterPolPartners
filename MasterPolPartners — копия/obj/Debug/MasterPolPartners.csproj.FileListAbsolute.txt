@@ -1,0 +1,11 @@
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\bin\Debug\MasterPolPartners.exe.config
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\bin\Debug\MasterPolPartners.exe
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\bin\Debug\MasterPolPartners.pdb
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.csproj.AssemblyReference.cache
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.Properties.Resources.resources
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.csproj.GenerateResource.cache
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.csproj.CoreCompileInputs.cache
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.exe
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.pdb
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.FormTest.resources
+E:\4 курс\УП 02.01\MasterPolPartners\MasterPolPartners\obj\Debug\MasterPolPartners.FormAutorization.resources
